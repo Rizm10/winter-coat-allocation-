@@ -1,0 +1,226 @@
+{
+  "base": {
+    "Equal split": {
+      "matched": 856,
+      "requests": 1500,
+      "stock": 1000,
+      "unmatched_stock": 144,
+      "unmet_requests": 644,
+      "coverage_pct": 57.06666666666667,
+      "min_area_coverage_pct": 30.927835051546392,
+      "max_area_coverage_pct": 100.0,
+      "median_area_coverage_pct": 59.35314685314685,
+      "mean_abs_coverage_gap_pp": 18.45737613482266,
+      "areas_with_requests": 32,
+      "unused_at_dispatch": 144
+    },
+    "Need-proportional": {
+      "matched": 906,
+      "requests": 1500,
+      "stock": 1000,
+      "unmatched_stock": 94,
+      "unmet_requests": 594,
+      "coverage_pct": 60.4,
+      "min_area_coverage_pct": 48.45360824742268,
+      "max_area_coverage_pct": 75.0,
+      "median_area_coverage_pct": 62.17171717171717,
+      "mean_abs_coverage_gap_pp": 5.047089174169208,
+      "areas_with_requests": 32,
+      "unused_at_dispatch": 94
+    },
+    "Balanced allocation": {
+      "matched": 1000,
+      "requests": 1500,
+      "stock": 1000,
+      "unmatched_stock": 0,
+      "unmet_requests": 500,
+      "coverage_pct": 66.66666666666667,
+      "min_area_coverage_pct": 48.45360824742268,
+      "max_area_coverage_pct": 100.0,
+      "median_area_coverage_pct": 67.24292101341281,
+      "mean_abs_coverage_gap_pp": 5.525872744853377,
+      "areas_with_requests": 32,
+      "unused_at_dispatch": 0
+    }
+  },
+  "sensitivity": {
+    "reduced capacity": {
+      "Equal split": {
+        "matched": 822,
+        "requests": 1500,
+        "stock": 1000,
+        "unmatched_stock": 178,
+        "unmet_requests": 678,
+        "coverage_pct": 54.8,
+        "min_area_coverage_pct": 30.927835051546392,
+        "max_area_coverage_pct": 100.0,
+        "median_area_coverage_pct": 59.35314685314685,
+        "mean_abs_coverage_gap_pp": 20.553536672657355,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 178
+      },
+      "Need-proportional": {
+        "matched": 827,
+        "requests": 1500,
+        "stock": 1000,
+        "unmatched_stock": 173,
+        "unmet_requests": 673,
+        "coverage_pct": 55.13333333333333,
+        "min_area_coverage_pct": 32.98969072164948,
+        "max_area_coverage_pct": 75.0,
+        "median_area_coverage_pct": 60.88342440801458,
+        "mean_abs_coverage_gap_pp": 9.904983928316828,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 173
+      },
+      "Balanced allocation": {
+        "matched": 1000,
+        "requests": 1500,
+        "stock": 1000,
+        "unmatched_stock": 0,
+        "unmet_requests": 500,
+        "coverage_pct": 66.66666666666667,
+        "min_area_coverage_pct": 32.98969072164948,
+        "max_area_coverage_pct": 100.0,
+        "median_area_coverage_pct": 70.0,
+        "mean_abs_coverage_gap_pp": 19.183997712327596,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 0
+      }
+    },
+    "balanced stock": {
+      "Equal split": {
+        "matched": 891,
+        "requests": 1500,
+        "stock": 1000,
+        "unmatched_stock": 109,
+        "unmet_requests": 609,
+        "coverage_pct": 59.4,
+        "min_area_coverage_pct": 30.927835051546392,
+        "max_area_coverage_pct": 100.0,
+        "median_area_coverage_pct": 66.00580270793037,
+        "mean_abs_coverage_gap_pp": 20.99226485270782,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 109
+      },
+      "Need-proportional": {
+        "matched": 939,
+        "requests": 1500,
+        "stock": 1000,
+        "unmatched_stock": 61,
+        "unmet_requests": 561,
+        "coverage_pct": 62.6,
+        "min_area_coverage_pct": 48.45360824742268,
+        "max_area_coverage_pct": 75.0,
+        "median_area_coverage_pct": 66.66666666666666,
+        "mean_abs_coverage_gap_pp": 5.296012176745308,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 61
+      },
+      "Balanced allocation": {
+        "matched": 1000,
+        "requests": 1500,
+        "stock": 1000,
+        "unmatched_stock": 0,
+        "unmet_requests": 500,
+        "coverage_pct": 66.66666666666667,
+        "min_area_coverage_pct": 48.45360824742268,
+        "max_area_coverage_pct": 100.0,
+        "median_area_coverage_pct": 67.29020979020979,
+        "mean_abs_coverage_gap_pp": 5.1528079527556025,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 0
+      }
+    },
+    "higher requests": {
+      "Equal split": {
+        "matched": 917,
+        "requests": 2000,
+        "stock": 1000,
+        "unmatched_stock": 83,
+        "unmet_requests": 1083,
+        "coverage_pct": 45.85,
+        "min_area_coverage_pct": 23.25581395348837,
+        "max_area_coverage_pct": 100.0,
+        "median_area_coverage_pct": 48.846153846153854,
+        "mean_abs_coverage_gap_pp": 19.225242907984573,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 83
+      },
+      "Need-proportional": {
+        "matched": 941,
+        "requests": 2000,
+        "stock": 1000,
+        "unmatched_stock": 59,
+        "unmet_requests": 1059,
+        "coverage_pct": 47.05,
+        "min_area_coverage_pct": 36.434108527131784,
+        "max_area_coverage_pct": 56.25,
+        "median_area_coverage_pct": 50.0,
+        "mean_abs_coverage_gap_pp": 3.652234447686324,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 59
+      },
+      "Balanced allocation": {
+        "matched": 1000,
+        "requests": 2000,
+        "stock": 1000,
+        "unmatched_stock": 0,
+        "unmet_requests": 1000,
+        "coverage_pct": 50.0,
+        "min_area_coverage_pct": 36.434108527131784,
+        "max_area_coverage_pct": 71.01449275362319,
+        "median_area_coverage_pct": 50.0,
+        "mean_abs_coverage_gap_pp": 3.9148171093389528,
+        "areas_with_requests": 32,
+        "unused_at_dispatch": 0
+      }
+    }
+  },
+  "capacity_intervention": {
+    "target_minimum_coverage_pct": 60,
+    "additional_handling_slots": 33,
+    "areas": [
+      {
+        "local_authority": "Barnet",
+        "added_slots": 6
+      },
+      {
+        "local_authority": "Ealing",
+        "added_slots": 7
+      },
+      {
+        "local_authority": "Newham",
+        "added_slots": 12
+      },
+      {
+        "local_authority": "Tower Hamlets",
+        "added_slots": 8
+      }
+    ],
+    "metrics": {
+      "matched": 1000,
+      "requests": 1500,
+      "stock": 1000,
+      "unmatched_stock": 0,
+      "unmet_requests": 500,
+      "coverage_pct": 66.66666666666667,
+      "min_area_coverage_pct": 60.0,
+      "max_area_coverage_pct": 92.5925925925926,
+      "median_area_coverage_pct": 66.93989071038251,
+      "mean_abs_coverage_gap_pp": 2.8156395437100072,
+      "areas_with_requests": 32,
+      "unused_at_dispatch": 0
+    }
+  },
+  "stock_by_size": {
+    "0\u20134": 470,
+    "5\u20139": 330,
+    "10\u201315": 200
+  },
+  "simulated_requests_by_size": {
+    "0\u20134": 483,
+    "5\u20139": 522,
+    "10\u201315": 495
+  }
+}
